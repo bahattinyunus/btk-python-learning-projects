@@ -2,9 +2,6 @@
 
 # 🐍 BTK Akademi - Python Eğitim Projeleri
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![BTK Akademi](https://img.shields.io/badge/BTK_Akademi-Certified-red?style=for-the-badge)](https://www.btkakademi.gov.tr/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
